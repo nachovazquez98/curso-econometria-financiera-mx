@@ -1,0 +1,162 @@
+# Econometría Financiera en Python
+
+Curso abierto de **econometría financiera** en español, con datos de México: Bolsa Mexicana de Valores, Banco de México, INEGI y CNBV.
+
+El repositorio tiene dos partes que se complementan:
+
+- **Notebooks** (material académico): 17 notebooks en cuatro módulos. Cada uno explica la intuición y las fórmulas, implementa los métodos paso a paso, interpreta los resultados y termina con ejercicios y referencias.
+- **Laboratorio interactivo** (Streamlit): una aplicación web para experimentar con cada tema moviendo parámetros, sin escribir ni ejecutar código.
+
+Todo funciona **sin internet**: si no hay conexión, se usan datos sintéticos que imitan el comportamiento de los mercados.
+
+> Basado en las clases de *Econometría Financiera* de la Prof. **Ana Lorena Jiménez Preciado**, Especialidad en Administración de Riesgos Financieros, ESE-IPN. Ver [CREDITOS.md](CREDITOS.md).
+
+## Contenido
+
+### Módulo I · Fundamentos
+
+| # | Notebook | Temas |
+|---|---|---|
+| 00 | [Python y datos financieros](notebooks/00_python_y_datos_financieros.ipynb) | Yahoo Finance, API de Banxico, pandas con fechas, cambio de frecuencia, unión de bases |
+| 01 | [Rendimientos y volatilidad](notebooks/01_rendimientos_y_volatilidad.ipynb) | Rendimientos simples y logarítmicos, volatilidad, bandas de Bollinger, cruce de medias, colas pesadas |
+| 02 | [Regresión lineal](notebooks/02_regresion_lineal.ipynb) | MCO a mano, beta de una acción, regresión múltiple, VIF, entrenamiento y prueba |
+| 03 | [Portafolios de Markowitz](notebooks/03_portafolio_markowitz.ipynb) | Riesgo y rendimiento de un portafolio, Monte Carlo, frontera eficiente, razón de Sharpe |
+
+### Módulo II · Series de tiempo
+
+| # | Notebook | Temas |
+|---|---|---|
+| 04 | [Exploración y descomposición](notebooks/04_exploracion_series_de_tiempo.ipynb) | Visualización, tasas de crecimiento, limpieza, estacionalidad, ACF y PACF, descomposición |
+| 05 | [Interpolación y extrapolación](notebooks/05_interpolacion_y_extrapolacion.ipynb) | Lineal, Lagrange, splines cúbicos, de bimestral a mensual, extrapolación |
+| 06 | [Suavizamiento exponencial y Holt-Winters](notebooks/06_suavizamiento_exponencial_holt_winters.ipynb) | SES, Holt, Holt-Winters, tendencia amortiguada, validación cruzada temporal |
+| 07 | [Máxima verosimilitud, AIC y BIC](notebooks/07_maxima_verosimilitud_aic_bic.ipynb) | Estimación por MV, normal vs t de Student, selección de rezagos, razón de verosimilitudes |
+| 08 | [Estacionariedad y ARIMA](notebooks/08_estacionariedad_y_arima.ipynb) | Raíz unitaria (ADF, PP, KPSS), Box-Jenkins, diagnóstico de residuales, validación, SARIMA |
+
+### Módulo III · Aprendizaje automático
+
+| # | Notebook | Temas |
+|---|---|---|
+| 09 | [K vecinos más cercanos (KNN)](notebooks/09_knn.ipynb) | Distancias, escalado, métricas de clasificación, validación cruzada, SMOTE, curva ROC |
+| 10 | [Componentes principales (PCA)](notebooks/10_pca.ipynb) | Eigenvalores y eigenvectores, factor de mercado del IPC, regresión por componentes |
+| 11 | [K-means y texto](notebooks/11_kmeans_y_texto.ipynb) | Codo y silueta, clustering de emisoras, dendrograma, TF-IDF, SVD, clustering de noticias |
+| 12 | [DBSCAN](notebooks/12_dbscan.ipynb) | Clustering por densidad, k-distancias, ruido, países de América Latina |
+| 13 | [Ridge y LASSO](notebooks/13_ridge_y_lasso.ipynb) | Penalización L1 y L2, trayectorias de coeficientes, elección de α, selección de variables |
+
+### Módulo IV · Econometría financiera avanzada
+
+| # | Notebook | Temas |
+|---|---|---|
+| 14 | [Volatilidad: ARCH, GARCH y EGARCH](notebooks/14_volatilidad_arch_garch.ipynb) | Efectos ARCH, GARCH(1,1), distribución t, apalancamiento (GJR, EGARCH), pronóstico de volatilidad, VaR y prueba de Kupiec, volatilidad realizada |
+| 15 | [VAR y causalidad de Granger](notebooks/15_var_y_causalidad_granger.ipynb) | Vectores autorregresivos, selección de rezagos, causalidad de Granger, impulso-respuesta, descomposición de varianza |
+| 16 | [Cointegración y VECM](notebooks/16_cointegracion_y_vecm.ipynb) | Regresión espuria, Engle-Granger, modelo de corrección de errores, Johansen, VECM, *pairs trading* |
+
+El Módulo IV completa los temas del [programa oficial](CREDITOS.md) de la asignatura: predicción de volatilidades (ARCH, GARCH, EGARCH), cointegración (causalidad de Granger, vectores autorregresivos, corrección de errores) y máxima verosimilitud (notebooks 07 y 14).
+
+### Prácticas y lecturas
+
+- [Prácticas](practicas/README.md): regresión múltiple, ARIMA, KNN, PCA y clustering, volatilidad y cointegración, y un proyecto integrador con datos del INEGI.
+- [Lectura: instrumentos financieros y mercado de capitales](lecturas/instrumentos_financieros.md).
+- Cada notebook termina con **referencias**: la bibliografía del programa oficial (marcada como *[temario]*) y los artículos originales de cada método.
+
+## Laboratorio interactivo
+
+El laboratorio es una aplicación web en Streamlit con una página por tema. Cada página incluye un resumen de la teoría, controles para experimentar, **preguntas guía** y ligas a su notebook y a su práctica.
+
+| Módulo | Páginas |
+|---|---|
+| I · Fundamentos | Rendimientos y volatilidad · Regresión y beta · Portafolio de Markowitz |
+| II · Series de tiempo | Procesos y estacionariedad (simulador) · Holt-Winters · ARIMA |
+| III · Aprendizaje automático | KNN con frontera de decisión · PCA y clustering · Ridge y LASSO |
+| IV · Econometría avanzada | GARCH y VaR · VAR y Granger · Cointegración (simulador de regresión espuria) |
+
+**Uso sugerido en clase:** leer la teoría en el notebook → experimentar en el laboratorio respondiendo las preguntas guía → formalizar en la práctica.
+
+Para abrirlo en tu computadora (desde la raíz del repositorio, con el entorno instalado):
+
+```bash
+streamlit run laboratorio/app.py
+```
+
+Para publicarlo en línea gratis, conecta este repositorio en [Streamlit Community Cloud](https://streamlit.io/cloud) e indica `laboratorio/app.py` como archivo principal.
+
+## Cómo usarlo
+
+### Opción 1: Google Colab (sin instalar nada)
+
+Abre cualquier notebook con el botón **Abrir en Colab** que aparece al inicio. La primera celda clona este repositorio para tener los datos y las utilidades, e instala `arch` en los notebooks que lo necesitan.
+
+### Opción 2: en tu computadora
+
+```bash
+git clone https://github.com/nachovazquez98/econometria-financiera.git
+cd econometria-financiera
+python -m venv .venv
+source .venv/bin/activate        # en Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+jupyter lab                      # notebooks
+streamlit run laboratorio/app.py # laboratorio
+```
+
+Probado con Python 3.12.
+
+### Sin internet
+
+Los datos de Banxico, INEGI y CNBV vienen incluidos en `datos/`. Para los precios de Yahoo Finance y las noticias de Hugging Face:
+
+- Si una descarga falla, se usan automáticamente **datos sintéticos** y se avisa en pantalla.
+- Para forzar este modo (por ejemplo en un salón sin red), define la variable de entorno `ECONFIN_SIN_CONEXION=1`, o activa el interruptor de la barra lateral del laboratorio.
+
+Los datos sintéticos (`sinteticos.py`) imitan los hechos estilizados de los mercados: clusters de volatilidad GARCH, colas pesadas, correlación entre emisoras con factores de mercado y sector, un episodio de estrés en 2020 y un ETF cointegrado con su índice. El código funciona igual, pero los números no coinciden con los comentarios de los notebooks, que se escribieron con datos reales.
+
+### Token de Banxico (opcional)
+
+Para descargar series actualizadas del [SIE de Banxico](https://www.banxico.org.mx/SieInternet/) se necesita un **token personal gratuito**: <https://www.banxico.org.mx/SieAPIRest/service/v1/token>.
+
+**Nunca escribas el token dentro de un notebook.** Guárdalo como variable de entorno:
+
+```bash
+# Linux / macOS
+export BANXICO_TOKEN="tu_token"
+# Windows (PowerShell)
+$env:BANXICO_TOKEN="tu_token"
+```
+
+En Google Colab, guárdalo en el panel **Secrets** (ícono de llave) con el nombre `BANXICO_TOKEN` y ejecuta:
+
+```python
+import os
+from google.colab import userdata
+os.environ["BANXICO_TOKEN"] = userdata.get("BANXICO_TOKEN")
+```
+
+Sin token todo funciona igual con la copia de `datos/banxico_mensual.csv`.
+
+## Estructura
+
+```
+econometria-financiera/
+├── notebooks/      17 notebooks en cuatro módulos (material académico)
+├── laboratorio/    aplicación Streamlit: app.py, comun.py y una página por tema
+├── practicas/      enunciados de las prácticas y del proyecto integrador
+├── lecturas/       material de lectura complementario
+├── datos/          datos abiertos (ver datos/FUENTES.md)
+│   └── proyecto/   series del INEGI y DataMéxico para el proyecto integrador
+├── utilidades.py   leer datos y descargar de Yahoo, Banxico y Hugging Face
+├── sinteticos.py   datos simulados para trabajar sin conexión
+└── requirements.txt
+```
+
+`utilidades.py` es intencionalmente pequeño: todo el análisis se escribe dentro de los notebooks para que se pueda leer paso a paso.
+
+## Notas
+
+- Los precios se descargan de Yahoo Finance al ejecutar cada notebook, con fechas fijas para que los resultados sean reproducibles. Yahoo a veces limita las descargas: si pasa, se usarán datos sintéticos; espera unos minutos y vuelve a ejecutar.
+- Las fechas de los ejemplos terminan entre 2024 y principios de 2025. Puedes cambiarlas para trabajar con datos más recientes.
+
+## Contribuir
+
+Las correcciones y mejoras son bienvenidas: abre un *issue* o un *pull request*. Si usas este material en una clase, se agradece que lo cites.
+
+## Licencia
+
+Código bajo licencia **MIT** y contenido bajo **CC BY 4.0**. Ver [LICENSE](LICENSE) y [CREDITOS.md](CREDITOS.md).

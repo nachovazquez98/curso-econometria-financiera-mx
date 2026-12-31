@@ -1,0 +1,13 @@
+# Entornos y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secretos: nunca subas tu token de Banxico
+.env
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

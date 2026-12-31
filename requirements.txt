@@ -1,0 +1,15 @@
+# Probado con Python 3.12. Instalar con: pip install -r requirements.txt
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+seaborn>=0.13
+scipy>=1.11
+statsmodels>=0.14
+scikit-learn>=1.4
+imbalanced-learn>=0.12
+arch>=6.2
+yfinance>=0.2.40
+requests>=2.31
+openpyxl>=3.1
+jupyter
+streamlit>=1.40
