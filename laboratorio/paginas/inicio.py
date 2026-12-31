@@ -9,7 +9,10 @@ st.write(
     "académico principal, con la teoría completa, el código paso a paso y los ejercicios."
 )
 
-st.subheader("Cómo usarlo en clase")
+st.info(f"¿Estudias por tu cuenta? Sigue la [guía de estudio]({REPO}/blob/main/GUIA_DE_ESTUDIO.md): plan de 16 semanas, "
+        "qué página del laboratorio usar cada semana y autoevaluación con respuestas.", icon="📖")
+
+st.subheader("Cómo usarlo")
 st.markdown(
     """
 1. **Lee la teoría** en el notebook del tema (cada página tiene la liga).

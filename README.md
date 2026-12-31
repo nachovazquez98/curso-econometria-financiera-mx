@@ -11,6 +11,20 @@ Todo funciona **sin internet**: si no hay conexión, se usan datos sintéticos q
 
 > Basado en las clases de *Econometría Financiera* de la Prof. **Ana Lorena Jiménez Preciado**, Especialidad en Administración de Riesgos Financieros, ESE-IPN. Ver [CREDITOS.md](CREDITOS.md).
 
+## Empieza aquí
+
+Este repositorio es **un solo curso completo** para aprender econometría financiera y riesgos por tu cuenta, con todo en un mismo lugar:
+
+| Parte | Para qué sirve |
+|---|---|
+| 📖 [Guía de estudio](GUIA_DE_ESTUDIO.md) | **Punto de partida.** Requisitos previos, plan de 16 semanas, método de estudio y autoevaluación con respuestas |
+| 📓 [Notebooks](#contenido) | La teoría, el código paso a paso y los ejercicios. Cada uno enlaza al anterior, al siguiente y a su página del laboratorio |
+| 🧪 [Laboratorio](#laboratorio-interactivo) | Experimentar con cada tema moviendo controles, sin programar |
+| 📝 [Prácticas](practicas/README.md) | Aplicar lo aprendido a datos reales y un proyecto final |
+| 📚 [Lecturas](lecturas/instrumentos_financieros.md) y [referencias](CREDITOS.md) | Contexto financiero y bibliografía académica |
+
+**En tres pasos:** [instala el curso](#instalación-en-tu-computadora-3-pasos) → abre la [guía de estudio](GUIA_DE_ESTUDIO.md) → empieza por el [notebook 00](notebooks/00_python_y_datos_financieros.ipynb).
+
 ## Temario oficial y dónde se ve cada tema
 
 El curso sigue el programa de la asignatura **Econometría Financiera** de la Especialidad en Administración de Riesgos Financieros (ESE-IPN). Su objetivo general es *dotar al estudiante de técnicas estadísticas y econométricas para el trabajo con series de tiempo, de manera que pueda analizar y simular el comportamiento de la información financiera mediante el modelado de volatilidad, y evaluar su impacto en diversos instrumentos financieros y en la cuantificación de riesgos*.
@@ -88,7 +102,7 @@ El laboratorio es una aplicación web en Streamlit con una página por tema. Cad
 | III · Aprendizaje automático | KNN con frontera de decisión · PCA y clustering · Ridge y LASSO |
 | IV · Econometría avanzada | GARCH y VaR · VAR y Granger · Cointegración (simulador de regresión espuria) |
 
-**Uso sugerido en clase:** leer la teoría en el notebook → experimentar en el laboratorio respondiendo las preguntas guía → formalizar en la práctica.
+**Uso sugerido:** leer la teoría en el notebook → experimentar en el laboratorio respondiendo las preguntas guía → formalizar en la práctica. La [guía de estudio](GUIA_DE_ESTUDIO.md) indica qué página corresponde a cada semana.
 
 El laboratorio se instala y se usa **en tu propia computadora**: no necesita cuentas ni servidores, y después de la primera instalación funciona sin internet. Ver la sección siguiente.
 
@@ -169,6 +183,7 @@ Sin token todo funciona igual con la copia de `datos/banxico_mensual.csv`.
 
 ```
 econometria-riesgos-bmv/
+├── GUIA_DE_ESTUDIO.md  ruta de aprendizaje, plan de 16 semanas y autoevaluación
 ├── notebooks/      17 notebooks en cuatro módulos (material académico)
 ├── laboratorio/    aplicación Streamlit: app.py, comun.py y una página por tema
 ├── practicas/      enunciados de las prácticas y del proyecto integrador
