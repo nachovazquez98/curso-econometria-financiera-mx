@@ -38,6 +38,13 @@ st.markdown(
 """
 )
 
+st.subheader("Abrirlo de nuevo")
+st.write(
+    "El laboratorio corre en tu propia computadora. Para volver a abrirlo, haz doble clic en "
+    "`iniciar_laboratorio` (`.bat` en Windows, `.command` en macOS, `.sh` en Linux) dentro de la carpeta del curso. "
+    "Para cerrarlo, cierra la ventana de la terminal. Los notebooks se abren igual con `iniciar_notebooks`."
+)
+
 st.subheader("Sin internet")
 st.write(
     "Si no hay conexión (o activas el **modo sin conexión** en la barra lateral), el laboratorio usa precios "

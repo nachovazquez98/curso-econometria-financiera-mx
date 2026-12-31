@@ -1,0 +1,4 @@
+# Los lanzadores de Windows se guardan con CRLF (sin conversión); los de macOS y Linux, con LF
+*.bat -text
+*.sh text eol=lf
+*.command text eol=lf

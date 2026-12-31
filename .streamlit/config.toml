@@ -1,0 +1,9 @@
+# Configuración del laboratorio (se lee al ejecutar desde la raíz del repositorio)
+[server]
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#1f4e8c"

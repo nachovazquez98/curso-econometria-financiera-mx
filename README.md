@@ -71,21 +71,38 @@ El laboratorio es una aplicación web en Streamlit con una página por tema. Cad
 
 **Uso sugerido en clase:** leer la teoría en el notebook → experimentar en el laboratorio respondiendo las preguntas guía → formalizar en la práctica.
 
-Para abrirlo en tu computadora (desde la raíz del repositorio, con el entorno instalado):
+El laboratorio se instala y se usa **en tu propia computadora**: no necesita cuentas ni servidores, y después de la primera instalación funciona sin internet. Ver la sección siguiente.
 
-```bash
-streamlit run laboratorio/app.py
-```
+## Instalación en tu computadora (3 pasos)
 
-Para publicarlo en línea gratis, conecta este repositorio en [Streamlit Community Cloud](https://streamlit.io/cloud) e indica `laboratorio/app.py` como archivo principal.
+No necesitas saber programar ni usar la terminal.
 
-## Cómo usarlo
+1. **Instala Python** (3.10 o más reciente; se recomienda 3.12) desde <https://www.python.org/downloads/>.
+   En Windows, durante la instalación **marca la casilla "Add python.exe to PATH"**.
+2. **Descarga este repositorio:** botón verde **Code → Download ZIP** y descomprímelo en una carpeta. Si usas git: `git clone https://github.com/nachovazquez98/econometria-financiera.git`.
+3. **Haz doble clic** en el archivo de tu sistema:
 
-### Opción 1: Google Colab (sin instalar nada)
+| Sistema | Laboratorio interactivo | Notebooks (JupyterLab) |
+|---|---|---|
+| Windows | `iniciar_laboratorio.bat` | `iniciar_notebooks.bat` |
+| macOS | `iniciar_laboratorio.command` | `iniciar_notebooks.command` |
+| Linux | `iniciar_laboratorio.sh` | `iniciar_notebooks.sh` |
 
-Abre cualquier notebook con el botón **Abrir en Colab** que aparece al inicio. La primera celda clona este repositorio para tener los datos y las utilidades, e instala `arch` en los notebooks que lo necesitan.
+La **primera vez** se crea un entorno aislado en la carpeta `.venv` y se instalan las librerías (necesita internet y tarda unos minutos). Después se abre directamente en tu navegador, también **sin internet**. Para cerrar, cierra la ventana negra (la terminal) que se abrió.
 
-### Opción 2: en tu computadora
+**Si algo falla:**
+
+- *Windows dice que no encuentra Python:* reinstálalo marcando "Add python.exe to PATH".
+- *macOS no deja abrir el archivo* ("desarrollador no identificado"): clic derecho sobre el archivo → **Abrir** → **Abrir**. Si dice que no tiene permisos, abre la Terminal en la carpeta y escribe `bash iniciar_laboratorio.sh`.
+- *Linux:* desde una terminal en la carpeta, ejecuta `bash iniciar_laboratorio.sh`. En Ubuntu o Debian puede hacer falta `sudo apt install python3-venv`.
+- *La instalación quedó a medias:* borra la carpeta `.venv` y vuelve a hacer doble clic.
+- *Para desinstalar:* borra la carpeta del curso. No se instala nada fuera de ella.
+
+### Google Colab (sin instalar nada)
+
+Abre cualquier notebook con el botón **Abrir en Colab** que aparece al inicio. La primera celda clona este repositorio para tener los datos y las utilidades, e instala `arch` en los notebooks que lo necesitan. El laboratorio interactivo no está disponible en Colab.
+
+### Instalación manual (usuarios con experiencia)
 
 ```bash
 git clone https://github.com/nachovazquez98/econometria-financiera.git
@@ -96,8 +113,6 @@ pip install -r requirements.txt
 jupyter lab                      # notebooks
 streamlit run laboratorio/app.py # laboratorio
 ```
-
-Probado con Python 3.12.
 
 ### Sin internet
 
@@ -141,6 +156,8 @@ econometria-financiera/
 ├── lecturas/       material de lectura complementario
 ├── datos/          datos abiertos (ver datos/FUENTES.md)
 │   └── proyecto/   series del INEGI y DataMéxico para el proyecto integrador
+├── scripts/        instalador usado por los lanzadores iniciar_*
+├── iniciar_*       lanzadores de doble clic (Windows .bat, macOS .command, Linux .sh)
 ├── utilidades.py   leer datos y descargar de Yahoo, Banxico y Hugging Face
 ├── sinteticos.py   datos simulados para trabajar sin conexión
 └── requirements.txt
