@@ -1,6 +1,6 @@
-# Econometría Financiera en Python
+# Econometría de Riesgos BMV
 
-Curso abierto de **econometría financiera** en español, con datos de México: Bolsa Mexicana de Valores, Banco de México, INEGI y CNBV.
+Curso abierto de **econometría financiera y administración de riesgos** en Python y en español, con datos de México: Bolsa Mexicana de Valores (BMV), Banco de México, INEGI y CNBV.
 
 El repositorio tiene dos partes que se complementan:
 
@@ -10,6 +10,25 @@ El repositorio tiene dos partes que se complementan:
 Todo funciona **sin internet**: si no hay conexión, se usan datos sintéticos que imitan el comportamiento de los mercados.
 
 > Basado en las clases de *Econometría Financiera* de la Prof. **Ana Lorena Jiménez Preciado**, Especialidad en Administración de Riesgos Financieros, ESE-IPN. Ver [CREDITOS.md](CREDITOS.md).
+
+## Temario oficial y dónde se ve cada tema
+
+El curso sigue el programa de la asignatura **Econometría Financiera** de la Especialidad en Administración de Riesgos Financieros (ESE-IPN). Su objetivo general es *dotar al estudiante de técnicas estadísticas y econométricas para el trabajo con series de tiempo, de manera que pueda analizar y simular el comportamiento de la información financiera mediante el modelado de volatilidad, y evaluar su impacto en diversos instrumentos financieros y en la cuantificación de riesgos*.
+
+| Unidad del programa oficial | Subtemas | Notebooks |
+|---|---|---|
+| **1. Introducción a las series de tiempo** | Manejo de software econométrico (en el programa, GRETL; aquí, Python) | [00](notebooks/00_python_y_datos_financieros.ipynb), [01](notebooks/01_rendimientos_y_volatilidad.ipynb), [04](notebooks/04_exploracion_series_de_tiempo.ipynb) |
+| **2. Predicción de rendimientos de mercado (ARMA)** | Procesos AR y MA, metodología Box-Jenkins | [08](notebooks/08_estacionariedad_y_arima.ipynb) |
+| | Suavización exponencial | [06](notebooks/06_suavizamiento_exponencial_holt_winters.ipynb) |
+| **3. Predicción de volatilidades** | Modelos de varianza condicional, ARCH, GARCH y E-GARCH | [14](notebooks/14_volatilidad_arch_garch.ipynb) |
+| **4. Cointegración** | Causalidad en sentido de Granger, vectores autorregresivos | [15](notebooks/15_var_y_causalidad_granger.ipynb) |
+| | Pruebas de cointegración, vectores con corrección de error, pruebas de hipótesis e interpretación | [16](notebooks/16_cointegracion_y_vecm.ipynb) |
+| **5. Máxima verosimilitud y rendimientos de alta frecuencia** | Supuestos de máxima verosimilitud, distribuciones estimadas por MV, pruebas de hipótesis | [07](notebooks/07_maxima_verosimilitud_aic_bic.ipynb) |
+| | Volatilidad realizada y datos de alta frecuencia | [14](notebooks/14_volatilidad_arch_garch.ipynb) (sección 10) |
+
+**Temas complementarios vistos en clase** (no aparecen en el programa oficial, pero fueron parte del curso y de sus prácticas): regresión lineal y multicolinealidad ([02](notebooks/02_regresion_lineal.ipynb)), portafolios de Markowitz ([03](notebooks/03_portafolio_markowitz.ipynb)), interpolación ([05](notebooks/05_interpolacion_y_extrapolacion.ipynb)) y aprendizaje automático ([09](notebooks/09_knn.ipynb) a [13](notebooks/13_ridge_y_lasso.ipynb)).
+
+**Evaluación del programa oficial:** 100% con trabajos continuos aplicados a situaciones de mercado. Las [prácticas](practicas/README.md) siguen ese formato. La bibliografía del programa está en [CREDITOS.md](CREDITOS.md) y se cita en cada notebook con la marca *[temario]*.
 
 ## Contenido
 
@@ -50,7 +69,7 @@ Todo funciona **sin internet**: si no hay conexión, se usan datos sintéticos q
 | 15 | [VAR y causalidad de Granger](notebooks/15_var_y_causalidad_granger.ipynb) | Vectores autorregresivos, selección de rezagos, causalidad de Granger, impulso-respuesta, descomposición de varianza |
 | 16 | [Cointegración y VECM](notebooks/16_cointegracion_y_vecm.ipynb) | Regresión espuria, Engle-Granger, modelo de corrección de errores, Johansen, VECM, *pairs trading* |
 
-El Módulo IV completa los temas del [programa oficial](CREDITOS.md) de la asignatura: predicción de volatilidades (ARCH, GARCH, EGARCH), cointegración (causalidad de Granger, vectores autorregresivos, corrección de errores) y máxima verosimilitud (notebooks 07 y 14).
+El Módulo IV completa las unidades 3 y 4 del [temario oficial](#temario-oficial-y-dónde-se-ve-cada-tema): predicción de volatilidades y cointegración.
 
 ### Prácticas y lecturas
 
@@ -79,7 +98,7 @@ No necesitas saber programar ni usar la terminal.
 
 1. **Instala Python** (3.10 o más reciente; se recomienda 3.12) desde <https://www.python.org/downloads/>.
    En Windows, durante la instalación **marca la casilla "Add python.exe to PATH"**.
-2. **Descarga el curso:** baja el archivo **Source code (zip)** de la [última versión](https://github.com/nachovazquez98/econometria-financiera/releases/latest) (o el botón verde **Code → Download ZIP** para la versión más reciente en desarrollo) y descomprímelo en una carpeta. Si usas git: `git clone https://github.com/nachovazquez98/econometria-financiera.git`.
+2. **Descarga el curso:** baja el archivo **Source code (zip)** de la [última versión](https://github.com/nachovazquez98/econometria-riesgos-bmv/releases/latest) (o el botón verde **Code → Download ZIP** para la versión más reciente en desarrollo) y descomprímelo en una carpeta. Si usas git: `git clone https://github.com/nachovazquez98/econometria-riesgos-bmv.git`.
 3. **Haz doble clic** en el archivo de tu sistema:
 
 | Sistema | Laboratorio interactivo | Notebooks (JupyterLab) |
@@ -105,8 +124,8 @@ Abre cualquier notebook con el botón **Abrir en Colab** que aparece al inicio. 
 ### Instalación manual (usuarios con experiencia)
 
 ```bash
-git clone https://github.com/nachovazquez98/econometria-financiera.git
-cd econometria-financiera
+git clone https://github.com/nachovazquez98/econometria-riesgos-bmv.git
+cd econometria-riesgos-bmv
 python -m venv .venv
 source .venv/bin/activate        # en Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -149,7 +168,7 @@ Sin token todo funciona igual con la copia de `datos/banxico_mensual.csv`.
 ## Estructura
 
 ```
-econometria-financiera/
+econometria-riesgos-bmv/
 ├── notebooks/      17 notebooks en cuatro módulos (material académico)
 ├── laboratorio/    aplicación Streamlit: app.py, comun.py y una página por tema
 ├── practicas/      enunciados de las prácticas y del proyecto integrador

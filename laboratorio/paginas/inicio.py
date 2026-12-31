@@ -2,7 +2,7 @@ import streamlit as st
 
 from comun import REPO
 
-st.title("📊 Laboratorio de Econometría Financiera")
+st.title("📊 Laboratorio · Econometría de Riesgos BMV")
 st.write(
     "Este laboratorio **complementa** los notebooks del curso: aquí puedes mover parámetros, cambiar de activo "
     "y ver de inmediato qué pasa, sin escribir ni ejecutar código. Los notebooks siguen siendo el material "
