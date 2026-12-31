@@ -16,7 +16,7 @@ if str(RAIZ) not in sys.path:
 
 import utilidades  # noqa: E402  (necesita RAIZ en sys.path)
 
-REPO = "https://github.com/nachovazquez98/econometria-riesgos-bmv"
+REPO = "https://github.com/nachovazquez98/curso-econometria-financiera-mx"
 INICIO_DEFECTO = pd.Timestamp("2019-01-01")
 FIN_DEFECTO = pd.Timestamp("2025-01-01")
 
@@ -31,7 +31,7 @@ def encabezado(titulo, descripcion, notebook=None, practica=None):
     if notebook:
         ligas.append(f"📓 [Notebook {notebook[:2]}]({REPO}/blob/main/notebooks/{notebook})")
         ligas.append(f"[Abrir en Colab](https://colab.research.google.com/github/nachovazquez98/"
-                     f"econometria-riesgos-bmv/blob/main/notebooks/{notebook})")
+                     f"curso-econometria-financiera-mx/blob/main/notebooks/{notebook})")
     if practica:
         ligas.append(f"📝 [Práctica]({REPO}/blob/main/practicas/{practica})")
     if ligas:

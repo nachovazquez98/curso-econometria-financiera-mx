@@ -1,4 +1,4 @@
-# Econometría de Riesgos BMV
+# Curso de Econometría Financiera MX
 
 Curso abierto de **econometría financiera y administración de riesgos** en Python y en español, con datos de México: Bolsa Mexicana de Valores (BMV), Banco de México, INEGI y CNBV.
 
@@ -112,7 +112,7 @@ No necesitas saber programar ni usar la terminal.
 
 1. **Instala Python** (3.10 o más reciente; se recomienda 3.12) desde <https://www.python.org/downloads/>.
    En Windows, durante la instalación **marca la casilla "Add python.exe to PATH"**.
-2. **Descarga el curso:** baja el archivo **Source code (zip)** de la [última versión](https://github.com/nachovazquez98/econometria-riesgos-bmv/releases/latest) (o el botón verde **Code → Download ZIP** para la versión más reciente en desarrollo) y descomprímelo en una carpeta. Si usas git: `git clone https://github.com/nachovazquez98/econometria-riesgos-bmv.git`.
+2. **Descarga el curso:** baja el archivo **Source code (zip)** de la [última versión](https://github.com/nachovazquez98/curso-econometria-financiera-mx/releases/latest) (o el botón verde **Code → Download ZIP** para la versión más reciente en desarrollo) y descomprímelo en una carpeta. Si usas git: `git clone https://github.com/nachovazquez98/curso-econometria-financiera-mx.git`.
 3. **Haz doble clic** en el archivo de tu sistema:
 
 | Sistema | Laboratorio interactivo | Notebooks (JupyterLab) |
@@ -138,8 +138,8 @@ Abre cualquier notebook con el botón **Abrir en Colab** que aparece al inicio. 
 ### Instalación manual (usuarios con experiencia)
 
 ```bash
-git clone https://github.com/nachovazquez98/econometria-riesgos-bmv.git
-cd econometria-riesgos-bmv
+git clone https://github.com/nachovazquez98/curso-econometria-financiera-mx.git
+cd curso-econometria-financiera-mx
 python -m venv .venv
 source .venv/bin/activate        # en Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -182,7 +182,7 @@ Sin token todo funciona igual con la copia de `datos/banxico_mensual.csv`.
 ## Estructura
 
 ```
-econometria-riesgos-bmv/
+curso-econometria-financiera-mx/
 ├── GUIA_DE_ESTUDIO.md  ruta de aprendizaje, plan de 16 semanas y autoevaluación
 ├── notebooks/      17 notebooks en cuatro módulos (material académico)
 ├── laboratorio/    aplicación Streamlit: app.py, comun.py y una página por tema

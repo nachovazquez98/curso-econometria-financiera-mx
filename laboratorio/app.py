@@ -1,5 +1,5 @@
 """
-Laboratorio interactivo del curso Econometría de Riesgos BMV.
+Laboratorio interactivo del Curso de Econometría Financiera MX.
 
 Ejecutar desde la raíz del repositorio:
     streamlit run laboratorio/app.py
@@ -7,7 +7,7 @@ Ejecutar desde la raíz del repositorio:
 
 import streamlit as st
 
-st.set_page_config(page_title="Laboratorio · Econometría de Riesgos BMV", page_icon="📊", layout="wide")
+st.set_page_config(page_title="Laboratorio · Curso de Econometría Financiera MX", page_icon="📊", layout="wide")
 
 from comun import barra_lateral  # noqa: E402
 
