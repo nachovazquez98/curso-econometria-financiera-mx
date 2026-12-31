@@ -79,7 +79,7 @@ No necesitas saber programar ni usar la terminal.
 
 1. **Instala Python** (3.10 o más reciente; se recomienda 3.12) desde <https://www.python.org/downloads/>.
    En Windows, durante la instalación **marca la casilla "Add python.exe to PATH"**.
-2. **Descarga este repositorio:** botón verde **Code → Download ZIP** y descomprímelo en una carpeta. Si usas git: `git clone https://github.com/nachovazquez98/econometria-financiera.git`.
+2. **Descarga el curso:** baja el archivo **Source code (zip)** de la [última versión](https://github.com/nachovazquez98/econometria-financiera/releases/latest) (o el botón verde **Code → Download ZIP** para la versión más reciente en desarrollo) y descomprímelo en una carpeta. Si usas git: `git clone https://github.com/nachovazquez98/econometria-financiera.git`.
 3. **Haz doble clic** en el archivo de tu sistema:
 
 | Sistema | Laboratorio interactivo | Notebooks (JupyterLab) |
